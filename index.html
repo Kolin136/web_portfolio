@@ -135,10 +135,6 @@
     margin-top: 28px; padding: 24px;
     background: var(--surface); border: 1px solid var(--line); border-radius: 14px;
   }
-  .profile-photo {
-    flex: none; width: 160px; aspect-ratio: 3 / 4; object-fit: cover;
-    border-radius: 10px; border: 1px solid var(--line);
-  }
   .profile-info { flex: 1; min-width: 0; margin: 0; display: grid; gap: 12px; font-size: 15px; }
   .profile-info > div { display: grid; grid-template-columns: 96px 1fr; gap: 12px; }
   .profile-info dt { font-weight: 700; color: var(--muted); }
@@ -253,7 +249,6 @@
     section.project { padding-top: 64px; }
     .overview { padding: 18px; }
     .profile { flex-direction: column; align-items: center; padding: 20px 18px; }
-    .profile-photo { width: 140px; }
     .profile-info { width: 100%; }
     .profile-info > div { grid-template-columns: 1fr; gap: 2px; }    .metric tr { display: grid; grid-template-columns: 1fr auto; column-gap: 12px; padding: 4px 0; }
     .metric td.name { grid-column: 1 / -1; width: auto; padding-bottom: 2px; }
@@ -294,7 +289,6 @@
   <header class="hero">
     <h1>최재석<span>Choi JaeSeok</span> 이력서 · 포트폴리오</h1>
     <div class="profile">
-      <img class="profile-photo" src="seok.jpg" alt="최재석 프로필 사진">
       <dl class="profile-info">
         <div><dt>Email</dt><dd><a href="mailto:jsowb136@gmail.com">jsowb136@gmail.com</a></dd></div>        <div><dt>Education</dt><dd>
           <ul>
