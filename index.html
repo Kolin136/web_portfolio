@@ -274,7 +274,6 @@
       <a href="#work">실무 경력</a>
       <a href="#rag">RAG 챗봇</a>
       <a href="#shortsgen">쇼츠젠</a>
-      <a href="#journee">Journee – AI</a>
     </div>
     <div class="theme-toggle" role="group" aria-label="화면 테마">
       <button type="button" data-set-theme="light" aria-pressed="true">
@@ -723,45 +722,6 @@
         <ul>
           <li>Celery 워커 실행 시 Flask 애플리케이션을 로드하여, Celery가 Flask의 환경 설정을 참조할 수 있도록 구성</li>
           <li>Celery에서 큐에 담긴 작업을 실행할 때 자동으로 Flask 컨텍스트가 활성화되도록, Celery의 기본 태스크 동작 방식을 변경하여 커스텀 태스크 클래스를 적용</li>
-        </ul>
-      </div>
-    </article>
-  </section>
-
-  <!-- ================= JOURNEE ================= -->
-  <section class="project" id="journee">
-    <div class="project-head">
-      <span class="tag">Side Project · Chrome 웹 스토어 배포</span>
-      <h2>Journee – AI</h2>
-      <p class="meta">Chrome 웹 스토어 정식 배포 (25.09) · <a href="https://chromewebstore.google.com/detail/journee-%E2%80%93-ai/lcbcdbdnckjnhdjeajbjokhlkepdcchb" target="_blank" rel="noopener">스토어 링크</a></p>
-    </div>
-
-    <div class="overview">
-      <h4>[소개]</h4>
-      <p>하루 동안의 브라우저 방문 기록을 Gemini가 분석해 개인화된 일기로 자동 작성해주는 크롬 확장 프로그램</p>
-      <figure style="margin:18px 0 22px">
-        <img src="image.png" alt="Journee – AI 확장 프로그램 화면" loading="lazy">
-      </figure>
-      <h4>[주 기술 스택]</h4>
-      <ul class="chips">
-        <li>JavaScript</li><li>Chrome Extension</li><li>Google Gemini API</li>
-      </ul>
-      <h4>[기능 흐름]</h4>
-      <ol>
-        <li>날짜 선택 → 해당 날짜 방문 기록 수집 (Chrome 내부 페이지·로컬 파일 등 자동 제외)</li>
-        <li>도메인별 그룹화 → 일기에 포함하지 않을 사이트 선택 제외</li>
-        <li>필터링된 기록 + 사용자 커스텀 프롬프트로 Gemini API 호출해 일기 생성</li>
-        <li>별도 서버 없이 사용자 본인 API 키로 동작, 데이터는 브라우저 로컬에만 저장</li>
-      </ol>
-    </div>
-
-    <article class="feature">
-      <h3><span class="num">✓</span>배포 과정, 성과</h3>
-      <div class="block">
-        <ul>
-          <li>방문 기록 등 민감 권한의 사용 사유를 심사 항목에 명시하고 개인정보처리방침 작성·공개</li>
-          <li><code>chrome.i18n</code> API로 한국어/영어 UI 지원</li>
-          <li>로컬 실행 수준에서 끝나지 않고, 심사를 거쳐 누구나 설치 가능한 서비스로 배포 완료</li>
         </ul>
       </div>
     </article>
